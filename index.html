@@ -1,0 +1,428 @@
+:Landing Page Exclusiva para Lara:lara_santander_landing.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta de Venta Exclusiva | Lara</title>
+    <!-- Tailwind CSS para diseño fluido y responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (Elegancia) e Inter (Legibilidad Moderna) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons para iconografía moderna premium -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        fucsia: '#dd116f',
+                        crema: '#fcfaf7',
+                        cremaOscuro: '#f5efe6',
+                        carbon: '#111111',
+                        carbonSuave: '#1c1c1c'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Transiciones suaves globales */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfaf7;
+            color: #111111;
+        }
+        .luxury-gradient {
+            background: linear-gradient(135deg, rgba(28,28,28,0.9) 0%, rgba(17,17,17,0.95) 100%);
+        }
+        .fucsia-glow:hover {
+            box-shadow: 0 10px 30px -10px rgba(221, 17, 111, 0.4);
+        }
+        /* Ocultar barra de scroll en navegadores manteniendo funcionalidad */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fbf9f6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dd116f33;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #dd116f88;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- HEADER / NAVEGACIÓN PREMIUM -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-cremaOscuro transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-fucsia font-bold text-2xl tracking-widest font-serif">A</span>
+                <span class="font-light tracking-widest text-sm uppercase text-gray-800">| Premium Real Estate</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-medium text-gray-600">
+                <a href="#propiedad" class="hover:text-fucsia transition-colors">Tu Propiedad</a>
+                <a href="#analisis" class="hover:text-fucsia transition-colors">Análisis de Mercado</a>
+                <a href="#valoracion" class="hover:text-fucsia transition-colors">Valoración</a>
+                <a href="#roadmap" class="hover:text-fucsia transition-colors">Hoja de Ruta</a>
+                <a href="#marketing" class="hover:text-fucsia transition-colors">Marketing Invisible</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <a href="#contacto" class="bg-fucsia text-white px-5 py-2.5 rounded-none text-xs uppercase tracking-widest font-semibold hover:bg-black transition-all duration-300 fucsia-glow">
+                    Contactar Agente
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1: HERO (Lara, así vamos a vender tu casa...) -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-carbon">
+        <!-- Imagen de salón moderno de lujo de fondo -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80" alt="Salón moderno de lujo" class="w-full h-full object-cover object-center opacity-40 scale-105 transition-transform duration-10000 ease-out" id="hero-bg">
+            <div class="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/50 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center text-white py-12">
+            <span class="inline-block text-fucsia text-xs font-semibold tracking-[0.25em] uppercase mb-4 animate-fade-in">Presentación Exclusiva para Lara</span>
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight mb-8">
+                Lara, así vamos a vender tu casa por un <span class="italic font-normal text-fucsia">precio óptimo</span> de mercado.
+            </h1>
+            <p class="text-gray-300 text-sm md:text-base max-w-2xl mx-auto font-light leading-relaxed mb-12">
+                Diseñamos una estrategia a medida para tu exclusiva propiedad en <span class="text-white font-medium">calle Jesús de Monasterio, Santander</span>. Fusionamos tecnología, marketing de precisión y máxima discreción.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#propiedad" class="w-full sm:w-auto px-8 py-4 bg-fucsia text-white text-xs uppercase tracking-widest font-semibold hover:bg-white hover:text-carbon transition-all duration-300 shadow-lg">
+                    Comenzar Análisis
+                </a>
+                <a href="#valoracion" class="w-full sm:w-auto px-8 py-4 border border-white/30 text-white text-xs uppercase tracking-widest font-semibold hover:bg-white/10 transition-all duration-300">
+                    Ver Valoración
+                </a>
+            </div>
+        </div>
+        
+        <!-- Indicador de scroll flotante -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+            <a href="#propiedad" class="text-white/60 hover:text-fucsia transition-colors">
+                <i data-lucide="chevron-down" class="w-8 h-8"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: TU PROPIEDAD EN DETALLE (Resumen de los datos aportados) -->
+    <section id="propiedad" class="py-24 bg-crema border-b border-cremaOscuro">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-5">
+                    <span class="text-fucsia text-xs font-semibold tracking-widest uppercase block mb-3">La Propiedad</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-carbon font-semibold leading-tight mb-6">
+                        Análisis Técnico de tu Vivienda
+                    </h2>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-8">
+                        Cada metro cuadrado en la zona de Jesús de Monasterio tiene un valor estratégico. Hemos evaluado las características de tu 5ª planta para posicionarla en la cúspide del segmento de lujo en Santander.
+                    </p>
+                    
+                    <!-- Dirección física destacada -->
+                    <div class="flex items-start space-x-4 p-5 bg-white border border-cremaOscuro shadow-sm mb-6">
+                        <div class="bg-fucsia/10 p-3 text-fucsia">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xs uppercase tracking-widest text-gray-400 font-semibold">Ubicación de Prestigio</h4>
+                            <p class="text-carbon font-serif text-lg mt-1">Jesús de Monasterio 9, 5ª Planta, Santander</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Ficha 1: Espacio -->
+                    <div class="bg-white p-8 border border-cremaOscuro shadow-sm hover:border-fucsia/30 transition-all duration-300">
+                        <i data-lucide="maximize" class="w-8 h-8 text-fucsia mb-4"></i>
+                        <h3 class="text-sm uppercase tracking-widest text-gray-500 font-medium mb-1">Superficie Privada</h3>
+                        <p class="font-serif text-3xl text-carbon font-semibold">185 m²</p>
+                        <p class="text-xs text-gray-400 mt-2">Distribución óptima de gran amplitud</p>
+                    </div>
+
+                    <!-- Ficha 2: Construcción -->
+                    <div class="bg-white p-8 border border-cremaOscuro shadow-sm hover:border-fucsia/30 transition-all duration-300">
+                        <i data-lucide="calendar" class="w-8 h-8 text-fucsia mb-4"></i>
+                        <h3 class="text-sm uppercase tracking-widest text-gray-500 font-medium mb-1">Año de Edificación</h3>
+                        <p class="font-serif text-3xl text-carbon font-semibold">1999</p>
+                        <p class="text-xs text-gray-400 mt-2">Estructura consolidada de excelente calidad</p>
+                    </div>
+
+                    <!-- Ficha 3: Accesorios -->
+                    <div class="bg-white p-8 border border-cremaOscuro shadow-sm hover:border-fucsia/30 transition-all duration-300">
+                        <i data-lucide="box" class="w-8 h-8 text-fucsia mb-4"></i>
+                        <h3 class="text-sm uppercase tracking-widest text-gray-500 font-medium mb-1">Comodidades</h3>
+                        <p class="font-serif text-xl text-carbon font-semibold">Ascensor + Garaje</p>
+                        <p class="text-xs text-gray-400 mt-2">Doble valor añadido muy codiciado en el centro</p>
+                    </div>
+
+                    <!-- Ficha 4: Estado -->
+                    <div class="bg-white p-8 border border-cremaOscuro shadow-sm hover:border-fucsia/30 transition-all duration-300">
+                        <i data-lucide="sparkles" class="w-8 h-8 text-fucsia mb-4"></i>
+                        <h3 class="text-sm uppercase tracking-widest text-gray-500 font-medium mb-1">Conservación</h3>
+                        <p class="font-serif text-2xl text-carbon font-semibold text-fucsia">Totalmente Reformado</p>
+                        <p class="text-xs text-gray-400 mt-2">Listo para entrar a vivir inmediatamente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: MAPA COMPETITIVO (Tabla Comparativa) -->
+    <section id="analisis" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-fucsia text-xs font-semibold tracking-widest uppercase block mb-3">Estudio de Mercado</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-carbon font-semibold mb-6">El Escenario Competitivo</h2>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Comparamos tu piso con las operaciones más recientes en la zona para determinar nuestra ventaja competitiva. El garaje y tu reforma integral nos sitúan en un plano sumamente favorable.
+                </p>
+            </div>
+
+            <!-- Tabla de Comparación Elegante y Responsive -->
+            <div class="overflow-x-auto border border-cremaOscuro shadow-md rounded-lg">
+                <table class="w-full text-left border-collapse min-w-[700px]">
+                    <thead>
+                        <tr class="bg-crema border-b border-cremaOscuro">
+                            <th class="p-6 text-xs uppercase tracking-widest font-semibold text-gray-500">Inmueble</th>
+                            <th class="p-6 text-xs uppercase tracking-widest font-semibold text-gray-500">Superficie (m²)</th>
+                            <th class="p-6 text-xs uppercase tracking-widest font-semibold text-gray-500">Garaje</th>
+                            <th class="p-6 text-xs uppercase tracking-widest font-semibold text-gray-500">Estado / Ascensor</th>
+                            <th class="p-6 text-xs uppercase tracking-widest font-semibold text-gray-500">Precio de Venta</th>
+                            <th class="p-6 text-xs uppercase tracking-widest font-semibold text-gray-500">Ratio €/m²</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-cremaOscuro bg-white">
+                        <!-- Competidor 1 -->
+                        <tr class="hover:bg-crema/40 transition-colors">
+                            <td class="p-6 font-medium text-carbon">Piso Zona Centro A</td>
+                            <td class="p-6 text-gray-600">125 m²</td>
+                            <td class="p-6 text-emerald-600 font-medium flex items-center space-x-1">
+                                <i data-lucide="check-circle" class="w-4 h-4"></i> <span>Incluido</span>
+                            </td>
+                            <td class="p-6 text-gray-500">Estándar / Con Ascensor</td>
+                            <td class="p-6 font-serif text-lg font-semibold text-carbon">672.000 €</td>
+                            <td class="p-6 text-gray-500">5.376 €/m²</td>
+                        </tr>
+                        <!-- Propiedad Lara (Destacada) -->
+                        <tr class="bg-fucsia/5 border-l-4 border-l-fucsia">
+                            <td class="p-6 font-semibold text-carbon flex items-center space-x-2">
+                                <span class="bg-fucsia text-white text-[10px] uppercase font-bold px-2 py-0.5 rounded">Tu Inmueble</span>
+                                <span>Jesús de Monasterio</span>
+                            </td>
+                            <td class="p-6 font-semibold text-carbon">185 m²</td>
+                            <td class="p-6 text-emerald-600 font-semibold flex items-center space-x-1">
+                                <i data-lucide="check-circle" class="w-4 h-4"></i> <span>Incluido</span>
+                            </td>
+                            <td class="p-6 font-semibold text-fucsia">Reformado Premium / Con Ascensor</td>
+                            <td class="p-6 font-serif text-xl font-bold text-fucsia">Valoración Óptima</td>
+                            <td class="p-6 text-gray-600 font-semibold">Gran Atractivo</td>
+                        </tr>
+                        <!-- Competidor 2 -->
+                        <tr class="hover:bg-crema/40 transition-colors">
+                            <td class="p-6 font-medium text-carbon">Piso Zona Centro B</td>
+                            <td class="p-6 text-gray-600">195 m²</td>
+                            <td class="p-6 text-red-600 font-medium flex items-center space-x-1">
+                                <i data-lucide="x-circle" class="w-4 h-4"></i> <span>No Disponible</span>
+                            </td>
+                            <td class="p-6 text-gray-500">A reformar / Con Ascensor</td>
+                            <td class="p-6 font-serif text-lg font-semibold text-carbon">590.000 €</td>
+                            <td class="p-6 text-gray-500">3.025 €/m²</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Caja de Conclusión estratégica -->
+            <div class="mt-8 p-6 bg-crema border border-cremaOscuro rounded-lg flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center space-x-4">
+                    <div class="p-3 bg-fucsia text-white rounded-full">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm text-carbon uppercase tracking-wider">Ventaja Competitiva Clara</h4>
+                        <p class="text-xs text-gray-500 mt-1">Tu propiedad goza de ascensor, garaje y un estado impecable de reforma que la posiciona por encima del promedio del mercado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: LA HORQUILLA DE VALORACIÓN (Con Gráfico y Simulador) -->
+    <section id="valoracion" class="py-24 bg-crema border-t border-b border-cremaOscuro">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <!-- Textos e Información -->
+                <div class="lg:col-span-5">
+                    <span class="text-fucsia text-xs font-semibold tracking-widest uppercase block mb-3">Valoración Científica</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-carbon font-semibold leading-tight mb-6">
+                        Horquilla de Posicionamiento Estratégico
+                    </h2>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                        No estimamos al azar. Hemos diseñado tres escenarios de precio basados en la urgencia de venta y la exclusividad del cliente potencial. Nuestro objetivo principal es alcanzar el <span class="text-fucsia font-semibold">Precio Óptimo</span>.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 bg-white border border-cremaOscuro hover:border-l-4 hover:border-l-gray-400 transition-all">
+                            <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">Mínimo Recomendable</span>
+                            <span class="font-serif text-lg font-bold text-gray-700">570.000 €</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-white border border-fucsia/30 border-l-4 border-l-fucsia transition-all">
+                            <span class="text-xs uppercase tracking-wider text-fucsia font-bold">Precio Óptimo de Venta</span>
+                            <span class="font-serif text-xl font-bold text-fucsia">620.000 €</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-white border border-cremaOscuro hover:border-l-4 hover:border-l-carbon transition-all">
+                            <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">Máximo Aspiracional</span>
+                            <span class="font-serif text-lg font-bold text-carbon">635.000 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gráfico Visual de la Horquilla y Simulador Interactivo -->
+                <div class="lg:col-span-7 bg-white p-8 border border-cremaOscuro shadow-md rounded-xl">
+                    <h3 class="text-xs uppercase tracking-widest text-gray-400 font-bold mb-6">Gráfica Interactiva de Mercado</h3>
+                    
+                    <!-- Simulación de Barra de Rango -->
+                    <div class="relative pt-6 pb-4">
+                        <!-- Barra de Fondo -->
+                        <div class="h-3 w-full bg-gray-100 rounded-full relative">
+                            <!-- Barra coloreada de la Horquilla -->
+                            <div class="absolute h-full bg-gradient-to-r from-gray-400 via-fucsia to-carbon rounded-full" style="left: 15%; right: 10%;"></div>
+                        </div>
+
+                        <!-- Indicadores Fijos -->
+                        <div class="absolute -top-1 left-[15%] flex flex-col items-center">
+                            <div class="w-3 h-3 rounded-full bg-gray-400 ring-4 ring-white"></div>
+                            <span class="text-[10px] font-bold text-gray-500 mt-2">570K (Mín)</span>
+                        </div>
+
+                        <div class="absolute -top-2 left-[55%] flex flex-col items-center">
+                            <div class="w-5 h-5 rounded-full bg-fucsia ring-4 ring-white flex items-center justify-center text-[10px] text-white font-bold shadow-md">★</div>
+                            <span class="text-xs font-bold text-fucsia mt-1">620K (Óptimo)</span>
+                        </div>
+
+                        <div class="absolute -top-1 left-[90%] flex flex-col items-center">
+                            <div class="w-3 h-3 rounded-full bg-carbon ring-4 ring-white"></div>
+                            <span class="text-[10px] font-bold text-gray-500 mt-2">635K (Máx)</span>
+                        </div>
+                    </div>
+
+                    <!-- Panel de Impacto / Simulador de Venta -->
+                    <div class="mt-14 bg-crema p-6 rounded-lg border border-cremaOscuro">
+                        <h4 class="text-xs uppercase tracking-widest text-carbon font-bold mb-4">¿Qué significa cada precio?</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="clock" class="w-5 h-5 text-gray-400 flex-shrink-0 mt-0.5"></i>
+                                <p class="text-xs text-gray-500">
+                                    <strong class="text-carbon">Escenario de Liquidación (570.000€):</strong> Venta veloz en menos de 30 días, excelente para captar inversores inmediatos pero sin exprimir el valor de tu reforma.
+                                </p>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="target" class="w-5 h-5 text-fucsia flex-shrink-0 mt-0.5"></i>
+                                <p class="text-xs text-gray-600">
+                                    <strong class="text-fucsia">Escenario Objetivo (620.000€):</strong> Nuestro objetivo primordial. Equilibrio perfecto entre captar compradores cualificados y conseguir el máximo retorno de tu inversión.
+                                </p>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="award" class="w-5 h-5 text-carbon flex-shrink-0 mt-0.5"></i>
+                                <p class="text-xs text-gray-500">
+                                    <strong class="text-carbon">Escenario Premium (635.000€):</strong> Posicionamiento aspiracional de máxima exclusividad. Requiere más paciencia de exposición al mercado y un filtrado sumamente minucioso.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: ROADMAP DE VENTA (Línea de tiempo interactiva) -->
+    <section id="roadmap" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="text-fucsia text-xs font-semibold tracking-widest uppercase block mb-3">La Ruta al Éxito</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-carbon font-semibold mb-6">Hoja de Ruta de Venta</h2>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Estructuramos un plan milimétrico de 5 pasos clave para acompañarte de forma segura y sin preocupaciones desde el primer acuerdo hasta la firma final.
+                </p>
+            </div>
+
+            <!-- Contenedor Timeline Vertical / Horizontal -->
+            <div class="relative">
+                <!-- Línea de Conexión de fondo -->
+                <div class="absolute left-1/2 top-0 bottom-0 w-0.5 bg-cremaOscuro -translate-x-1/2 hidden lg:block"></div>
+
+                <div class="space-y-16 relative">
+                    <!-- Paso 1 -->
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-0">
+                        <div class="w-full lg:w-[45%] lg:text-right">
+                            <span class="text-fucsia text-xs font-bold uppercase tracking-widest">Paso 01</span>
+                            <h3 class="font-serif text-xl text-carbon font-semibold mt-1 mb-2">Valoración Científica</h3>
+                            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+                                Establecemos el precio idóneo analizando de forma milimétrica el mercado local y el valor añadido de tu piso de 185m² con garaje.
+                            </p>
+                        </div>
+                        <div class="w-12 h-12 rounded-full bg-fucsia text-white flex items-center justify-center font-bold z-10 shadow-md">1</div>
+                        <div class="w-full lg:w-[45%]"></div>
+                    </div>
+
+                    <!-- Paso 2 -->
+                    <div class="flex flex-col lg:flex-row-reverse items-center justify-between gap-8 lg:gap-0">
+                        <div class="w-full lg:w-[45%] lg:text-left">
+                            <span class="text-fucsia text-xs font-bold uppercase tracking-widest">Paso 02</span>
+                            <h3 class="font-serif text-xl text-carbon font-semibold mt-1 mb-2">Papeleo y Aspectos Legales</h3>
+                            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+                                Nos encargamos de toda la burocracia, notas simples, certificados energéticos e informes para que tú no tengas que preocuparte por nada.
+                            </p>
+                        </div>
+                        <div class="w-12 h-12 rounded-full bg-fucsia text-white flex items-center justify-center font-bold z-10 shadow-md">2</div>
+                        <div class="w-full lg:w-[45%]"></div>
+                    </div>
+
+                    <!-- Paso 3 -->
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-0">
+                        <div class="w-full lg:w-[45%] lg:text-right">
+                            <span class="text-fucsia text-xs font-bold uppercase tracking-widest">Paso 03</span>
+                            <h3 class="font-serif text-xl text-carbon font-semibold mt-1 mb-2">Marketing Premium</h3>
+                            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+                                Realizamos un reportaje fotográfico profesional de tu reforma, planos 3D hiperrealistas, video con dron y dosier exclusivo de la vivienda.
+                            </p>
+                        </div>
+                        <div class="w-12 h-12 rounded-full bg-fucsia text-white flex items-center justify-center font-bold z-10 shadow-md">3</div>
+                        <div class="w-full lg:w-[45%]"></div>
+                    </div>
+
+                    <!-- Paso 4 -->
+                    <div class="flex flex-col lg:flex-row-reverse items-center justify-between gap-8 lg:gap-0">
+                        <div class="w-full lg:w-[45%] lg:text-left">
+                            <span class="text-fucsia text-xs font-bold uppercase tracking-widest">Paso 04</span>
+                            <h3 class="font-serif text-xl text-carbon font-semibold mt-1 mb-2">Lanzamiento Estratégico</h3>
+                            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+                                Presentación exclusiva a nuestra cartera activa de compradores nacionales e internacionales seleccionados meticulosamente.
+                            </p>
+                        </div>
+                        <div class="w-12 h-12 rounded-full bg-fucsia text-white flex items-center justify-center font-bold z-10 shadow-md">4</div>
+                        <div class="w-full lg:w-[45%]"></div>
+                    </div>
+
+                    <!-- Paso 5 -->
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-0">
+                        <div class="w-full lg:w-[45%] lg:text-right">
+                            <span class="text-fucsia text-xs font-bold uppercase tracking-widest">Paso 05</span>
+                            <h3 class="font-serif text-xl text-carbon font-semibold mt-1 mb-2">Cierre Exitoso</h3>
+                            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+                                Negociación experta enfocada a proteger el precio óptimo, gestión de arras y acompañamiento personalizado a la firma
